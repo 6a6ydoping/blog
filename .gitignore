@@ -1,0 +1,9 @@
+node_modules
+backend/dist
+backend/data.db
+backend/incase
+backend/server
+dist
+.DS_Store
+*.local
+.claude/
